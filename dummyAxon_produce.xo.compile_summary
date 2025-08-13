@@ -1,0 +1,228 @@
+<ENTRY>
+{
+ "thisFile": "/home/miahafiz/SpikerStream/dummyAxon_produce.xo.compile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Aug  8 03:26:58 2025",
+ "timestampMillis": "1754616418809",
+ "buildStep": {
+  "cmdId": "37a298ea-ea4b-4a75-a504-bc7a02f99d39",
+  "name": "v++",
+  "logFile": "/home/miahafiz/SpikerStream/_x/dummyAxon_produce/dummyAxon_produce.steps.log",
+  "commandLine": "/opt/xilinx/2025.1/Vitis/bin/unwrapped/lnx64.o/v++  --vivado.prop \"run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" --compile --platform xilinx_u55c_gen3x16_xdma_3_202210_1 --target hw --save-temps --debug -I . --kernel_frequency 200 --kernel dummyAxon_produce --output dummyAxon_produce.xo hls/dummyAxon_produce.cpp ",
+  "args": [
+   "--compile",
+   "--platform",
+   "xilinx_u55c_gen3x16_xdma_3_202210_1",
+   "--target",
+   "hw",
+   "--save-temps",
+   "--debug",
+   "-I",
+   ".",
+   "--kernel_frequency",
+   "200",
+   "--kernel",
+   "dummyAxon_produce",
+   "--output",
+   "dummyAxon_produce.xo",
+   "hls/dummyAxon_produce.cpp"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 03:26:58 2025",
+ "timestampMillis": "1754616418810",
+ "status": {
+  "cmdId": "37a298ea-ea4b-4a75-a504-bc7a02f99d39",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Fri Aug  8 03:27:04 2025",
+ "timestampMillis": "1754616424594",
+ "buildSummary": {
+  "hardwarePlatform": "xilinx_u55c_gen3x16_xdma_3_202210_1.xpfm",
+  "hardwareDsa": "",
+  "platformDirectory": "/opt/xilinx/platforms/xilinx_u55c_gen3x16_xdma_3_202210_1",
+  "runtime": "OpenCL",
+  "systemConfig": "Linux",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dummyAxon_produce",
+     "file": "/home/miahafiz/SpikerStream/dummyAxon_produce.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/miahafiz/SpikerStream/hls/dummyAxon_produce.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "Vitis V++ Compiler Release 2025.1. SW Build 6137779 on 2025-05-21-18:10:03"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 03:27:04 2025",
+ "timestampMillis": "1754616424621",
+ "buildStep": {
+  "cmdId": "9bb99d98-94b0-4bb6-b9a0-0d25d980047e",
+  "name": "vitis_hls",
+  "logFile": "/home/miahafiz/SpikerStream/_x/dummyAxon_produce/dummyAxon_produce/vitis_hls.log",
+  "commandLine": "-exec vitis_hls -f dummyAxon_produce.tcl -messageDb vitis_hls.pb",
+  "args": [
+   "-exec",
+   "vitis_hls",
+   "-f",
+   "dummyAxon_produce.tcl",
+   "-messageDb",
+   "vitis_hls.pb"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 03:27:04 2025",
+ "timestampMillis": "1754616424622",
+ "status": {
+  "cmdId": "9bb99d98-94b0-4bb6-b9a0-0d25d980047e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 03:28:37 2025",
+ "timestampMillis": "1754616517139",
+ "status": {
+  "cmdId": "9bb99d98-94b0-4bb6-b9a0-0d25d980047e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:37 2025",
+ "timestampMillis": "1754616517285",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/dummyAxon_produce/dummyAxon_produce/dummyAxon_produce/solution/.autopilot/db/dummyAxon_produce.design.xml",
+  "name": "dummyAxon_produce",
+  "fileType": "XML",
+  "reportType": "KERNEL_HLS_REPORT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:37 2025",
+ "timestampMillis": "1754616517295",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/dummyAxon_produce/hls_reports/dummyAxon_produce_csynth.rpt",
+  "name": "dummyAxon_produce",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_HLS_CSYNTH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:37 2025",
+ "timestampMillis": "1754616517297",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/dummyAxon_produce/dummyAxon_produce/dummyAxon_produce/solution/syn/report/dummyAxon_produce_csynth.xml",
+  "name": "dummyAxon_produce",
+  "fileType": "XML",
+  "reportType": "KERNEL_HLS_CSYNTH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:37 2025",
+ "timestampMillis": "1754616517384",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/dummyAxon_produce/system_estimate_dummyAxon_produce.xtxt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SYSTEM_ESTIMATE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 03:28:38 2025",
+ "timestampMillis": "1754616518066",
+ "status": {
+  "cmdId": "37a298ea-ea4b-4a75-a504-bc7a02f99d39",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:38 2025",
+ "timestampMillis": "1754616518238",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/dummyAxon_produce/v++_compile_dummyAxon_produce_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 03:28:38 2025",
+ "timestampMillis": "1754616518242",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/v++_compile_dummyAxon_produce_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

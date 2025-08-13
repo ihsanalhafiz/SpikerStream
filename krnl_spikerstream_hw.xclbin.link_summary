@@ -1,0 +1,1487 @@
+<ENTRY>
+{
+ "thisFile": "/home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin.link_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Aug  8 08:54:26 2025",
+ "timestampMillis": "1754636066935",
+ "buildStep": {
+  "cmdId": "1eff5ebe-fd25-47c0-a288-8ef278dc4dfa",
+  "name": "v++",
+  "logFile": "/home/miahafiz/SpikerStream/_x/link/link.steps.log",
+  "commandLine": "/opt/xilinx/2025.1/Vitis/bin/unwrapped/lnx64.o/v++  --vivado.prop \"run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --vivado.prop \"run.impl_1.{STEPS.PLACE_DESIGN.ARGS.MORE OPTIONS}={-retiming}\" --vivado.prop run.impl_1.STEPS.PHYS_OPT_DESIGN.IS_ENABLED=true --vivado.prop run.impl_1.STEPS.POST_ROUTE_PHYS_OPT_DESIGN.IS_ENABLED=true --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" --link --optimize 3 --platform xilinx_u55c_gen3x16_xdma_3_202210_1 --target hw --save-temps --debug --vivado.impl.jobs 32 --vivado.synth.jobs 32 --kernel_frequency 200 --config SpikerStream.cfg --output krnl_spikerstream_hw.xclbin krnl_axonloader.xo dummyAxon_consume.xo dummyAxon_produce.xo ",
+  "args": [
+   "--link",
+   "--optimize",
+   "3",
+   "--platform",
+   "xilinx_u55c_gen3x16_xdma_3_202210_1",
+   "--target",
+   "hw",
+   "--save-temps",
+   "--debug",
+   "--vivado.impl.jobs",
+   "32",
+   "--vivado.synth.jobs",
+   "32",
+   "--kernel_frequency",
+   "200",
+   "--config",
+   "SpikerStream.cfg",
+   "--output",
+   "krnl_spikerstream_hw.xclbin",
+   "krnl_axonloader.xo",
+   "dummyAxon_consume.xo",
+   "dummyAxon_produce.xo"
+  ],
+  "iniFiles": [
+   {
+    "path": "/home/miahafiz/SpikerStream/SpikerStream.cfg",
+    "content": "[connectivity]\nnk=AxonLoader:1:AxonLoader_0\nnk=dummyAxon_consume:1:dummyAxon_consume_0\nnk=dummyAxon_produce:1:dummyAxon_produce_0\n\nsp=AxonLoader_0.SynapseList0:HBM[0]\nsp=AxonLoader_0.SynapseList1:HBM[2]\nsp=AxonLoader_0.SynapseList2:HBM[4]\nsp=AxonLoader_0.SynapseList3:HBM[6]\nsp=AxonLoader_0.SynapseList4:HBM[8]\nsp=AxonLoader_0.SynapseList5:HBM[10]\nsp=AxonLoader_0.SynapseList6:HBM[12]\nsp=AxonLoader_0.SynapseList7:HBM[14]\nsp=AxonLoader_0.SynapseList8:HBM[16]\nsp=AxonLoader_0.SynapseList9:HBM[18]\nsp=AxonLoader_0.SpikeRecorder0:HBM[20]\nsp=AxonLoader_0.SpikeRecorder1:HBM[22]\nsp=AxonLoader_0.SpikeRecorder2:HBM[24]\nsp=AxonLoader_0.SpikeRecorder3:HBM[26]\n\nstream_connect=AxonLoader_0.SynapseStream0:dummyAxon_consume_0.SynapseStream0:16\nstream_connect=AxonLoader_0.SynapseStream1:dummyAxon_consume_0.SynapseStream1:16\nstream_connect=AxonLoader_0.SynapseStream2:dummyAxon_consume_0.SynapseStream2:16\nstream_connect=AxonLoader_0.SynapseStream3:dummyAxon_consume_0.SynapseStream3:16\nstream_connect=AxonLoader_0.SynapseStream4:dummyAxon_consume_0.SynapseStream4:16\nstream_connect=AxonLoader_0.SynapseStream5:dummyAxon_consume_0.SynapseStream5:16\nstream_connect=AxonLoader_0.SynapseStream6:dummyAxon_consume_0.SynapseStream6:16\nstream_connect=AxonLoader_0.SynapseStream7:dummyAxon_consume_0.SynapseStream7:16\nstream_connect=AxonLoader_0.SynapseStream8:dummyAxon_consume_0.SynapseStream8:16\nstream_connect=AxonLoader_0.SynapseStream9:dummyAxon_consume_0.SynapseStream9:16\n\nstream_connect=dummyAxon_produce_0.SpikeOut0:AxonLoader_0.SpikeOutIn0:16\nstream_connect=dummyAxon_produce_0.SpikeOut1:AxonLoader_0.SpikeOutIn1:16\nstream_connect=dummyAxon_produce_0.SpikeOut2:AxonLoader_0.SpikeOutIn2:16\nstream_connect=dummyAxon_produce_0.SpikeOut3:AxonLoader_0.SpikeOutIn3:16\nstream_connect=dummyAxon_produce_0.SpikeOut4:AxonLoader_0.SpikeOutIn4:16\nstream_connect=dummyAxon_produce_0.SpikeOut5:AxonLoader_0.SpikeOutIn5:16\nstream_connect=dummyAxon_produce_0.SpikeOut6:AxonLoader_0.SpikeOutIn6:16\nstream_connect=dummyAxon_produce_0.SpikeOut7:AxonLoader_0.SpikeOutIn7:16\nstream_connect=dummyAxon_produce_0.SpikeOut8:AxonLoader_0.SpikeOutIn8:16\nstream_connect=dummyAxon_produce_0.SpikeOut9:AxonLoader_0.SpikeOutIn9:16\nstream_connect=dummyAxon_produce_0.SpikeOut10:AxonLoader_0.SpikeOutIn10:16\nstream_connect=dummyAxon_produce_0.SpikeOut11:AxonLoader_0.SpikeOutIn11:16\nstream_connect=dummyAxon_produce_0.SpikeOut12:AxonLoader_0.SpikeOutIn12:16\nstream_connect=dummyAxon_produce_0.SpikeOut13:AxonLoader_0.SpikeOutIn13:16\nstream_connect=dummyAxon_produce_0.SpikeOut14:AxonLoader_0.SpikeOutIn14:16\nstream_connect=dummyAxon_produce_0.SpikeOut15:AxonLoader_0.SpikeOutIn15:16\nstream_connect=dummyAxon_produce_0.SpikeOut16:AxonLoader_0.SpikeOutIn16:16\nstream_connect=dummyAxon_produce_0.SpikeOut17:AxonLoader_0.SpikeOutIn17:16\nstream_connect=dummyAxon_produce_0.SpikeOut18:AxonLoader_0.SpikeOutIn18:16\nstream_connect=dummyAxon_produce_0.SpikeOut19:AxonLoader_0.SpikeOutIn19:16\nstream_connect=dummyAxon_produce_0.SpikeOut20:AxonLoader_0.SpikeOutIn20:16\nstream_connect=dummyAxon_produce_0.SpikeOut21:AxonLoader_0.SpikeOutIn21:16\nstream_connect=dummyAxon_produce_0.SpikeOut22:AxonLoader_0.SpikeOutIn22:16\nstream_connect=dummyAxon_produce_0.SpikeOut23:AxonLoader_0.SpikeOutIn23:16\nstream_connect=dummyAxon_produce_0.SpikeOut24:AxonLoader_0.SpikeOutIn24:16\nstream_connect=dummyAxon_produce_0.SpikeOut25:AxonLoader_0.SpikeOutIn25:16\nstream_connect=dummyAxon_produce_0.SpikeOut26:AxonLoader_0.SpikeOutIn26:16\nstream_connect=dummyAxon_produce_0.SpikeOut27:AxonLoader_0.SpikeOutIn27:16\nstream_connect=dummyAxon_produce_0.SpikeOut28:AxonLoader_0.SpikeOutIn28:16\nstream_connect=dummyAxon_produce_0.SpikeOut29:AxonLoader_0.SpikeOutIn29:16\nstream_connect=dummyAxon_produce_0.SpikeOut30:AxonLoader_0.SpikeOutIn30:16\nstream_connect=dummyAxon_produce_0.SpikeOut31:AxonLoader_0.SpikeOutIn31:16\nstream_connect=dummyAxon_produce_0.SpikeOut32:AxonLoader_0.SpikeOutIn32:16\nstream_connect=dummyAxon_produce_0.SpikeOut33:AxonLoader_0.SpikeOutIn33:16\nstream_connect=dummyAxon_produce_0.SpikeOut34:AxonLoader_0.SpikeOutIn34:16\nstream_connect=dummyAxon_produce_0.SpikeOut35:AxonLoader_0.SpikeOutIn35:16\nstream_connect=dummyAxon_produce_0.SpikeOut36:AxonLoader_0.SpikeOutIn36:16\nstream_connect=dummyAxon_produce_0.SpikeOut37:AxonLoader_0.SpikeOutIn37:16\nstream_connect=dummyAxon_produce_0.SpikeOut38:AxonLoader_0.SpikeOutIn38:16\nstream_connect=dummyAxon_produce_0.SpikeOut39:AxonLoader_0.SpikeOutIn39:16\n\n#slr=AxonLoader_0:SLR0\n\n[vivado]\nprop=run.impl_1.strategy=Performance_ExtraTimingOpt\n"
+   }
+  ],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:54:26 2025",
+ "timestampMillis": "1754636066938",
+ "status": {
+  "cmdId": "1eff5ebe-fd25-47c0-a288-8ef278dc4dfa",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Fri Aug  8 08:54:50 2025",
+ "timestampMillis": "1754636090537",
+ "buildSummary": {
+  "hardwarePlatform": "xilinx_u55c_gen3x16_xdma_3_202210_1.xpfm",
+  "hardwareDsa": "",
+  "platformDirectory": "/opt/xilinx/platforms/xilinx_u55c_gen3x16_xdma_3_202210_1",
+  "runtime": "OpenCL",
+  "systemConfig": "Linux",
+  "flow": "BF_LINK",
+  "target": "TT_HW",
+  "binaryContainer": {
+   "base": {
+    "type": "BT_UKNOWN",
+    "name": "krnl_spikerstream_hw",
+    "file": "/home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin",
+    "reports": [],
+    "uuid": ""
+   },
+   "kernels": []
+  },
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "AxonLoader",
+     "file": "/home/miahafiz/SpikerStream/krnl_axonloader.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/miahafiz/SpikerStream/_x/link/int/xo/AxonLoader/AxonLoader/cpu_sources/AxonLoader.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [
+     "AxonLoader_0"
+    ],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   },
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dummyAxon_consume",
+     "file": "/home/miahafiz/SpikerStream/dummyAxon_consume.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/miahafiz/SpikerStream/_x/link/int/xo/dummyAxon_consume/dummyAxon_consume/cpu_sources/dummyAxon_consume.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [
+     "dummyAxon_consume_0"
+    ],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   },
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dummyAxon_produce",
+     "file": "/home/miahafiz/SpikerStream/dummyAxon_produce.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/miahafiz/SpikerStream/_x/link/int/xo/dummyAxon_produce/dummyAxon_produce/cpu_sources/dummyAxon_produce.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [
+     "dummyAxon_produce_0"
+    ],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "Vitis V++ Compiler Release 2025.1. SW Build 6137779 on 2025-05-21-18:10:03"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 08:54:51 2025",
+ "timestampMillis": "1754636091668",
+ "buildStep": {
+  "cmdId": "50e4ee9f-82e8-4d08-b7e8-697fd3238926",
+  "name": "system_link",
+  "logFile": "",
+  "commandLine": "system_link --xo /home/miahafiz/SpikerStream/krnl_axonloader.xo --xo /home/miahafiz/SpikerStream/dummyAxon_consume.xo --xo /home/miahafiz/SpikerStream/dummyAxon_produce.xo -keep --config /home/miahafiz/SpikerStream/_x/link/int/syslinkConfig.ini --xpfm /opt/xilinx/platforms/xilinx_u55c_gen3x16_xdma_3_202210_1/xilinx_u55c_gen3x16_xdma_3_202210_1.xpfm --target hw --output_dir /home/miahafiz/SpikerStream/_x/link/int --temp_dir /home/miahafiz/SpikerStream/_x/link/sys_link",
+  "args": [
+   "--xo",
+   "/home/miahafiz/SpikerStream/krnl_axonloader.xo",
+   "--xo",
+   "/home/miahafiz/SpikerStream/dummyAxon_consume.xo",
+   "--xo",
+   "/home/miahafiz/SpikerStream/dummyAxon_produce.xo",
+   "-keep",
+   "--config",
+   "/home/miahafiz/SpikerStream/_x/link/int/syslinkConfig.ini",
+   "--xpfm",
+   "/opt/xilinx/platforms/xilinx_u55c_gen3x16_xdma_3_202210_1/xilinx_u55c_gen3x16_xdma_3_202210_1.xpfm",
+   "--target",
+   "hw",
+   "--output_dir",
+   "/home/miahafiz/SpikerStream/_x/link/int",
+   "--temp_dir",
+   "/home/miahafiz/SpikerStream/_x/link/sys_link"
+  ],
+  "iniFiles": [
+   {
+    "path": "/home/miahafiz/SpikerStream/_x/link/int/syslinkConfig.ini",
+    "content": "nk=AxonLoader:1:AxonLoader_0\nnk=dummyAxon_consume:1:dummyAxon_consume_0\nnk=dummyAxon_produce:1:dummyAxon_produce_0\nsc=AxonLoader_0.SynapseStream0:dummyAxon_consume_0.SynapseStream0:16\nsc=AxonLoader_0.SynapseStream1:dummyAxon_consume_0.SynapseStream1:16\nsc=AxonLoader_0.SynapseStream2:dummyAxon_consume_0.SynapseStream2:16\nsc=AxonLoader_0.SynapseStream3:dummyAxon_consume_0.SynapseStream3:16\nsc=AxonLoader_0.SynapseStream4:dummyAxon_consume_0.SynapseStream4:16\nsc=AxonLoader_0.SynapseStream5:dummyAxon_consume_0.SynapseStream5:16\nsc=AxonLoader_0.SynapseStream6:dummyAxon_consume_0.SynapseStream6:16\nsc=AxonLoader_0.SynapseStream7:dummyAxon_consume_0.SynapseStream7:16\nsc=AxonLoader_0.SynapseStream8:dummyAxon_consume_0.SynapseStream8:16\nsc=AxonLoader_0.SynapseStream9:dummyAxon_consume_0.SynapseStream9:16\nsc=dummyAxon_produce_0.SpikeOut0:AxonLoader_0.SpikeOutIn0:16\nsc=dummyAxon_produce_0.SpikeOut1:AxonLoader_0.SpikeOutIn1:16\nsc=dummyAxon_produce_0.SpikeOut2:AxonLoader_0.SpikeOutIn2:16\nsc=dummyAxon_produce_0.SpikeOut3:AxonLoader_0.SpikeOutIn3:16\nsc=dummyAxon_produce_0.SpikeOut4:AxonLoader_0.SpikeOutIn4:16\nsc=dummyAxon_produce_0.SpikeOut5:AxonLoader_0.SpikeOutIn5:16\nsc=dummyAxon_produce_0.SpikeOut6:AxonLoader_0.SpikeOutIn6:16\nsc=dummyAxon_produce_0.SpikeOut7:AxonLoader_0.SpikeOutIn7:16\nsc=dummyAxon_produce_0.SpikeOut8:AxonLoader_0.SpikeOutIn8:16\nsc=dummyAxon_produce_0.SpikeOut9:AxonLoader_0.SpikeOutIn9:16\nsc=dummyAxon_produce_0.SpikeOut10:AxonLoader_0.SpikeOutIn10:16\nsc=dummyAxon_produce_0.SpikeOut11:AxonLoader_0.SpikeOutIn11:16\nsc=dummyAxon_produce_0.SpikeOut12:AxonLoader_0.SpikeOutIn12:16\nsc=dummyAxon_produce_0.SpikeOut13:AxonLoader_0.SpikeOutIn13:16\nsc=dummyAxon_produce_0.SpikeOut14:AxonLoader_0.SpikeOutIn14:16\nsc=dummyAxon_produce_0.SpikeOut15:AxonLoader_0.SpikeOutIn15:16\nsc=dummyAxon_produce_0.SpikeOut16:AxonLoader_0.SpikeOutIn16:16\nsc=dummyAxon_produce_0.SpikeOut17:AxonLoader_0.SpikeOutIn17:16\nsc=dummyAxon_produce_0.SpikeOut18:AxonLoader_0.SpikeOutIn18:16\nsc=dummyAxon_produce_0.SpikeOut19:AxonLoader_0.SpikeOutIn19:16\nsc=dummyAxon_produce_0.SpikeOut20:AxonLoader_0.SpikeOutIn20:16\nsc=dummyAxon_produce_0.SpikeOut21:AxonLoader_0.SpikeOutIn21:16\nsc=dummyAxon_produce_0.SpikeOut22:AxonLoader_0.SpikeOutIn22:16\nsc=dummyAxon_produce_0.SpikeOut23:AxonLoader_0.SpikeOutIn23:16\nsc=dummyAxon_produce_0.SpikeOut24:AxonLoader_0.SpikeOutIn24:16\nsc=dummyAxon_produce_0.SpikeOut25:AxonLoader_0.SpikeOutIn25:16\nsc=dummyAxon_produce_0.SpikeOut26:AxonLoader_0.SpikeOutIn26:16\nsc=dummyAxon_produce_0.SpikeOut27:AxonLoader_0.SpikeOutIn27:16\nsc=dummyAxon_produce_0.SpikeOut28:AxonLoader_0.SpikeOutIn28:16\nsc=dummyAxon_produce_0.SpikeOut29:AxonLoader_0.SpikeOutIn29:16\nsc=dummyAxon_produce_0.SpikeOut30:AxonLoader_0.SpikeOutIn30:16\nsc=dummyAxon_produce_0.SpikeOut31:AxonLoader_0.SpikeOutIn31:16\nsc=dummyAxon_produce_0.SpikeOut32:AxonLoader_0.SpikeOutIn32:16\nsc=dummyAxon_produce_0.SpikeOut33:AxonLoader_0.SpikeOutIn33:16\nsc=dummyAxon_produce_0.SpikeOut34:AxonLoader_0.SpikeOutIn34:16\nsc=dummyAxon_produce_0.SpikeOut35:AxonLoader_0.SpikeOutIn35:16\nsc=dummyAxon_produce_0.SpikeOut36:AxonLoader_0.SpikeOutIn36:16\nsc=dummyAxon_produce_0.SpikeOut37:AxonLoader_0.SpikeOutIn37:16\nsc=dummyAxon_produce_0.SpikeOut38:AxonLoader_0.SpikeOutIn38:16\nsc=dummyAxon_produce_0.SpikeOut39:AxonLoader_0.SpikeOutIn39:16\nsp=AxonLoader_0.SynapseList0:HBM[0]\nsp=AxonLoader_0.SynapseList1:HBM[2]\nsp=AxonLoader_0.SynapseList2:HBM[4]\nsp=AxonLoader_0.SynapseList3:HBM[6]\nsp=AxonLoader_0.SynapseList4:HBM[8]\nsp=AxonLoader_0.SynapseList5:HBM[10]\nsp=AxonLoader_0.SynapseList6:HBM[12]\nsp=AxonLoader_0.SynapseList7:HBM[14]\nsp=AxonLoader_0.SynapseList8:HBM[16]\nsp=AxonLoader_0.SynapseList9:HBM[18]\nsp=AxonLoader_0.SpikeRecorder0:HBM[20]\nsp=AxonLoader_0.SpikeRecorder1:HBM[22]\nsp=AxonLoader_0.SpikeRecorder2:HBM[24]\nsp=AxonLoader_0.SpikeRecorder3:HBM[26]\n\n"
+   }
+  ],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:54:51 2025",
+ "timestampMillis": "1754636091669",
+ "status": {
+  "cmdId": "50e4ee9f-82e8-4d08-b7e8-697fd3238926",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:55:55 2025",
+ "timestampMillis": "1754636155453",
+ "status": {
+  "cmdId": "50e4ee9f-82e8-4d08-b7e8-697fd3238926",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 08:55:55 2025",
+ "timestampMillis": "1754636155513",
+ "buildStep": {
+  "cmdId": "138d43f0-7944-4a51-a087-0bda960dd1d3",
+  "name": "cf2sw",
+  "logFile": "",
+  "commandLine": "cf2sw -sdsl /home/miahafiz/SpikerStream/_x/link/int/sdsl.dat -rtd /home/miahafiz/SpikerStream/_x/link/int/cf2sw.rtd -nofilter /home/miahafiz/SpikerStream/_x/link/int/cf2sw_full.rtd -xclbin /home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.xml -o /home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.1.xml",
+  "args": [
+   "-sdsl",
+   "/home/miahafiz/SpikerStream/_x/link/int/sdsl.dat",
+   "-rtd",
+   "/home/miahafiz/SpikerStream/_x/link/int/cf2sw.rtd",
+   "-nofilter",
+   "/home/miahafiz/SpikerStream/_x/link/int/cf2sw_full.rtd",
+   "-xclbin",
+   "/home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.xml",
+   "-o",
+   "/home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.1.xml"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:55:55 2025",
+ "timestampMillis": "1754636155514",
+ "status": {
+  "cmdId": "138d43f0-7944-4a51-a087-0bda960dd1d3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:28 2025",
+ "timestampMillis": "1754636188698",
+ "status": {
+  "cmdId": "138d43f0-7944-4a51-a087-0bda960dd1d3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 08:56:28 2025",
+ "timestampMillis": "1754636188784",
+ "buildStep": {
+  "cmdId": "cf06e760-244a-46bb-9cfe-08cf07085c7c",
+  "name": "rtd2_system_diagram",
+  "logFile": "",
+  "commandLine": "rtd2SystemDiagram",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:28 2025",
+ "timestampMillis": "1754636188785",
+ "status": {
+  "cmdId": "cf06e760-244a-46bb-9cfe-08cf07085c7c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 08:56:29 2025",
+ "timestampMillis": "1754636189627",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/systemDiagramModel.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:29 2025",
+ "timestampMillis": "1754636189649",
+ "status": {
+  "cmdId": "cf06e760-244a-46bb-9cfe-08cf07085c7c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 08:56:29 2025",
+ "timestampMillis": "1754636189739",
+ "buildStep": {
+  "cmdId": "875e80b3-8bb2-47e4-ab46-085d77a1ce78",
+  "name": "vpl",
+  "logFile": "",
+  "commandLine": "vpl -t hw -f xilinx_u55c_gen3x16_xdma_3_202210_1 -s -g --kernel_frequency 200 --remote_ip_cache /home/miahafiz/SpikerStream/.ipcache --output_dir /home/miahafiz/SpikerStream/_x/link/int --log_dir /home/miahafiz/SpikerStream/_x/logs/link --report_dir /home/miahafiz/SpikerStream/_x/reports/link --config /home/miahafiz/SpikerStream/_x/link/int/vplConfig.ini -k /home/miahafiz/SpikerStream/_x/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/miahafiz/SpikerStream/_x/link --no-info --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_produce_1_0 --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_consume_1_0 --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_AxonLoader_1_0 --messageDb /home/miahafiz/SpikerStream/_x/link/run_link/vpl.pb /home/miahafiz/SpikerStream/_x/link/int/dr.bd.tcl",
+  "args": [
+   "-t",
+   "hw",
+   "-f",
+   "xilinx_u55c_gen3x16_xdma_3_202210_1",
+   "-s",
+   "-g",
+   "--kernel_frequency",
+   "200",
+   "--remote_ip_cache",
+   "/home/miahafiz/SpikerStream/.ipcache",
+   "--output_dir",
+   "/home/miahafiz/SpikerStream/_x/link/int",
+   "--log_dir",
+   "/home/miahafiz/SpikerStream/_x/logs/link",
+   "--report_dir",
+   "/home/miahafiz/SpikerStream/_x/reports/link",
+   "--config",
+   "/home/miahafiz/SpikerStream/_x/link/int/vplConfig.ini",
+   "-k",
+   "/home/miahafiz/SpikerStream/_x/link/int/kernel_info.dat",
+   "--webtalk_flag",
+   "Vitis",
+   "--temp_dir",
+   "/home/miahafiz/SpikerStream/_x/link",
+   "--no-info",
+   "--iprepo",
+   "/home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_produce_1_0",
+   "--iprepo",
+   "/home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_consume_1_0",
+   "--iprepo",
+   "/home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_AxonLoader_1_0",
+   "--messageDb",
+   "/home/miahafiz/SpikerStream/_x/link/run_link/vpl.pb",
+   "/home/miahafiz/SpikerStream/_x/link/int/dr.bd.tcl"
+  ],
+  "iniFiles": [
+   {
+    "path": "/home/miahafiz/SpikerStream/_x/link/int/vplConfig.ini",
+    "content": "[advanced]\nmisc=report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\nmisc=report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\nparam=compiler.enablePerformanceTrace=1\nparam=hw_emu.enableDebugWaveform=1\nparam=hw_emu.enableProfiling=1\nparam=compiler.vppCurrentWorkingDir=/home/miahafiz/SpikerStream\nmisc=BinaryName=krnl_spikerstream_hw\n\n[connectivity]\nnk=AxonLoader:1:AxonLoader_0\nnk=dummyAxon_consume:1:dummyAxon_consume_0\nnk=dummyAxon_produce:1:dummyAxon_produce_0\n\n[vivado]\nprop=run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\nprop=run.impl_1.{STEPS.PLACE_DESIGN.ARGS.MORE OPTIONS}={-retiming}\nprop=run.impl_1.STEPS.PHYS_OPT_DESIGN.IS_ENABLED=true\nprop=run.impl_1.STEPS.POST_ROUTE_PHYS_OPT_DESIGN.IS_ENABLED=true\nsynth.jobs=32\nimpl.jobs=32\nprop=run.impl_1.strategy=Performance_ExtraTimingOpt\n\n"
+   }
+  ],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:29 2025",
+ "timestampMillis": "1754636189740",
+ "status": {
+  "cmdId": "875e80b3-8bb2-47e4-ab46-085d77a1ce78",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Aug  8 08:56:32 2025",
+ "timestampMillis": "1754636192440",
+ "buildStep": {
+  "cmdId": "52b08f6a-56c4-44e4-9100-6eb62b907e3c",
+  "name": "vpl",
+  "logFile": "/home/miahafiz/SpikerStream/_x/link/link.steps.log",
+  "commandLine": "/opt/xilinx/2025.1/Vitis/bin/unwrapped/lnx64.o/vpl -t hw -f xilinx_u55c_gen3x16_xdma_3_202210_1 -s -g --kernel_frequency 200 --remote_ip_cache /home/miahafiz/SpikerStream/.ipcache --output_dir /home/miahafiz/SpikerStream/_x/link/int --log_dir /home/miahafiz/SpikerStream/_x/logs/link --report_dir /home/miahafiz/SpikerStream/_x/reports/link --config /home/miahafiz/SpikerStream/_x/link/int/vplConfig.ini -k /home/miahafiz/SpikerStream/_x/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/miahafiz/SpikerStream/_x/link --no-info --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_produce_1_0 --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_dummyAxon_consume_1_0 --iprepo /home/miahafiz/SpikerStream/_x/link/int/xo/ip_repo/xilinx_com_hls_AxonLoader_1_0 --messageDb /home/miahafiz/SpikerStream/_x/link/run_link/vpl.pb /home/miahafiz/SpikerStream/_x/link/int/dr.bd.tcl ",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream/_x/link/run_link"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:32 2025",
+ "timestampMillis": "1754636192440",
+ "status": {
+  "cmdId": "52b08f6a-56c4-44e4-9100-6eb62b907e3c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_VivadoProject",
+ "dateTimestamp": "Fri Aug  8 08:56:44 2025",
+ "timestampMillis": "1754636204195",
+ "vivadoProject": {
+  "openDir": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl",
+  "openScript": "openprj.tcl",
+  "relativeProject": "prj/prj.xpr"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 08:56:44 2025",
+ "timestampMillis": "1754636204225",
+ "buildStep": {
+  "cmdId": "24eb604c-5374-481d-ab24-d0a007ee25e6",
+  "name": "vivado",
+  "logFile": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl/vivado.log",
+  "commandLine": "vivado -log vivado.log -applog -m64 -messageDb vivado.pb -mode batch -source vpl.tcl -notrace",
+  "args": [
+   "-log",
+   "vivado.log",
+   "-applog",
+   " -m64",
+   "-messageDb",
+   "vivado.pb",
+   "-mode",
+   "batch",
+   "-source",
+   "vpl.tcl",
+   "-notrace"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream/_x/link/run_link"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 08:56:44 2025",
+ "timestampMillis": "1754636204226",
+ "status": {
+  "cmdId": "24eb604c-5374-481d-ab24-d0a007ee25e6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 09:01:32 2025",
+ "timestampMillis": "1754636492949",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/automation_summary_pre_synthesis.txt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "VITIS_DESIGN_FLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Aug  8 09:54:05 2025",
+ "timestampMillis": "1754639645839",
+ "buildStep": {
+  "cmdId": "b5cd9d44-8644-4582-a567-0a4f46381323",
+  "name": "vivado.impl",
+  "logFile": "",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 09:54:05 2025",
+ "timestampMillis": "1754639645840",
+ "status": {
+  "cmdId": "b5cd9d44-8644-4582-a567-0a4f46381323",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Aug  8 09:54:05 2025",
+ "timestampMillis": "1754639645841",
+ "buildStep": {
+  "cmdId": "54e1fe98-a30d-4817-a527-f52f29d1cabe",
+  "name": "vivado.impl.impl_1",
+  "logFile": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl/prj/prj.runs/impl_1/runme.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl/prj/prj.runs/impl_1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 09:54:05 2025",
+ "timestampMillis": "1754639645842",
+ "status": {
+  "cmdId": "54e1fe98-a30d-4817-a527-f52f29d1cabe",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 13:07:28 2025",
+ "timestampMillis": "1754651248287",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl/prj/prj.runs/impl_1/system_diagram.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 13:11:37 2025",
+ "timestampMillis": "1754651497994",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/kernel_service.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "KERNEL_SERVICE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 13:11:38 2025",
+ "timestampMillis": "1754651498007",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/kernel_service.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "KERNEL_SERVICE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:01:40 2025",
+ "timestampMillis": "1754654500963",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/vivado/vpl/prj/prj.runs/impl_1/dr_timing_summary.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY_FAIL",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:19 2025",
+ "timestampMillis": "1754655319156",
+ "status": {
+  "cmdId": "24eb604c-5374-481d-ab24-d0a007ee25e6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320204",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_synthed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320219",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_synthed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320245",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_synthed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320254",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_synthed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320285",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_placed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320294",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_placed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320323",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_slr_util_placed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SLR_UTIL_PLACED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320333",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_slr_util_placed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_SLR_UTIL_PLACED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320389",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_placed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320398",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_placed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320430",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_routed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320440",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_kernel_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320477",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_slr_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SLR_UTIL_ROUTED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320486",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_slr_util_routed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_SLR_UTIL_ROUTED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320544",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320553",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_full_util_routed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320588",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect10_17_0_synth_1_bd_85ad_interconnect10_17_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320598",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/ulp_hmss_0_0_synth_1_ulp_hmss_0_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320631",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect14_25_0_synth_1_bd_85ad_interconnect14_25_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320642",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/ulp_AxonLoader_0_0_synth_1_ulp_AxonLoader_0_0_utilization_synth.rpt",
+  "name": "AxonLoader",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320678",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect11_20_0_synth_1_bd_85ad_interconnect11_20_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320689",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect6_9_0_synth_1_bd_85ad_interconnect6_9_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320723",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect12_21_0_synth_1_bd_85ad_interconnect12_21_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320732",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect5_8_0_synth_1_bd_85ad_interconnect5_8_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320816",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect9_16_0_synth_1_bd_85ad_interconnect9_16_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320826",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect4_5_0_synth_1_bd_85ad_interconnect4_5_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320854",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect13_24_0_synth_1_bd_85ad_interconnect13_24_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320861",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect8_13_0_synth_1_bd_85ad_interconnect8_13_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320896",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect3_4_0_synth_1_bd_85ad_interconnect3_4_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320903",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect7_12_0_synth_1_bd_85ad_interconnect7_12_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320945",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect2_1_0_synth_1_bd_85ad_interconnect2_1_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320952",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/syn/bd_85ad_interconnect1_0_0_synth_1_bd_85ad_interconnect1_0_0_utilization_synth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:20 2025",
+ "timestampMillis": "1754655320984",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_system_diagram.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": "54e1fe98-a30d-4817-a527-f52f29d1cabe"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321207",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "54e1fe98-a30d-4817-a527-f52f29d1cabe"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321629",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpx",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "54e1fe98-a30d-4817-a527-f52f29d1cabe"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321740",
+ "status": {
+  "cmdId": "52b08f6a-56c4-44e4-9100-6eb62b907e3c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321786",
+ "status": {
+  "cmdId": "875e80b3-8bb2-47e4-ab46-085d77a1ce78",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321917",
+ "buildStep": {
+  "cmdId": "9d2c5f13-1024-4d5e-913a-cf37342ee50e",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "rtdgen",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321918",
+ "status": {
+  "cmdId": "9d2c5f13-1024-4d5e-913a-cf37342ee50e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:21 2025",
+ "timestampMillis": "1754655321976",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw_xml.rtd",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "XCLBIN_INFO",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:15:22 2025",
+ "timestampMillis": "1754655322107",
+ "buildStep": {
+  "cmdId": "48093de4-9016-49bf-a537-6a30e0be7664",
+  "name": "cf2sw",
+  "logFile": "",
+  "commandLine": "cf2sw -a /home/miahafiz/SpikerStream/_x/link/int/address_map.xml -sdsl /home/miahafiz/SpikerStream/_x/link/int/sdsl.dat -xclbin /home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.xml -rtd /home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.rtd -o /home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.xml",
+  "args": [
+   "-a",
+   "/home/miahafiz/SpikerStream/_x/link/int/address_map.xml",
+   "-sdsl",
+   "/home/miahafiz/SpikerStream/_x/link/int/sdsl.dat",
+   "-xclbin",
+   "/home/miahafiz/SpikerStream/_x/link/int/xclbin_orig.xml",
+   "-rtd",
+   "/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.rtd",
+   "-o",
+   "/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.xml"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:22 2025",
+ "timestampMillis": "1754655322108",
+ "status": {
+  "cmdId": "48093de4-9016-49bf-a537-6a30e0be7664",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:57 2025",
+ "timestampMillis": "1754655357218",
+ "status": {
+  "cmdId": "48093de4-9016-49bf-a537-6a30e0be7664",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:15:57 2025",
+ "timestampMillis": "1754655357221",
+ "buildStep": {
+  "cmdId": "77e000cd-cf25-4b76-bda8-46469d529742",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "writeSystemDiagram",
+  "args": [
+   "/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.rtd",
+   "/home/miahafiz/SpikerStream/_x/link/int/systemDiagramModelSlrBaseAddress.json"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358068",
+ "status": {
+  "cmdId": "77e000cd-cf25-4b76-bda8-46469d529742",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358134",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/systemDiagramModelSlrBaseAddress.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358154",
+ "status": {
+  "cmdId": "77e000cd-cf25-4b76-bda8-46469d529742",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358155",
+ "buildStep": {
+  "cmdId": "c53486a7-24dd-483c-9770-abdbc87a3581",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "writeAutomationSummary",
+  "args": [
+   "/home/miahafiz/SpikerStream/_x/link/int/automation_summary.txt"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358158",
+ "status": {
+  "cmdId": "c53486a7-24dd-483c-9770-abdbc87a3581",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358299",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/link/int/automation_summary.txt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "VITIS_DESIGN_FLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358305",
+ "status": {
+  "cmdId": "c53486a7-24dd-483c-9770-abdbc87a3581",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358402",
+ "status": {
+  "cmdId": "9d2c5f13-1024-4d5e-913a-cf37342ee50e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358487",
+ "buildStep": {
+  "cmdId": "772a20d4-e67a-41d2-8f4d-ac73c7831112",
+  "name": "xclbinutil",
+  "logFile": "",
+  "commandLine": "xclbinutil --add-section BITSTREAM:RAW:/home/miahafiz/SpikerStream/_x/link/int/partial.bit --force --target hw --key-value SYS:dfx_enable:true --add-section :JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.rtd --append-section :JSON:/home/miahafiz/SpikerStream/_x/link/int/appendSection.rtd --add-section CLOCK_FREQ_TOPOLOGY:JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw_xml.rtd --add-section BUILD_METADATA:JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw_build.rtd --add-section EMBEDDED_METADATA:RAW:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.xml --add-section SYSTEM_METADATA:RAW:/home/miahafiz/SpikerStream/_x/link/int/systemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:xilinx_u55c_gen3x16_xdma_3_202210_1 --output /home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin",
+  "args": [
+   "--add-section",
+   "BITSTREAM:RAW:/home/miahafiz/SpikerStream/_x/link/int/partial.bit",
+   "--force",
+   "--target",
+   "hw",
+   "--key-value",
+   "SYS:dfx_enable:true",
+   "--add-section",
+   ":JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.rtd",
+   "--append-section",
+   ":JSON:/home/miahafiz/SpikerStream/_x/link/int/appendSection.rtd",
+   "--add-section",
+   "CLOCK_FREQ_TOPOLOGY:JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw_xml.rtd",
+   "--add-section",
+   "BUILD_METADATA:JSON:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw_build.rtd",
+   "--add-section",
+   "EMBEDDED_METADATA:RAW:/home/miahafiz/SpikerStream/_x/link/int/krnl_spikerstream_hw.xml",
+   "--add-section",
+   "SYSTEM_METADATA:RAW:/home/miahafiz/SpikerStream/_x/link/int/systemDiagramModelSlrBaseAddress.json",
+   "--key-value",
+   "SYS:PlatformVBNV:xilinx_u55c_gen3x16_xdma_3_202210_1",
+   "--output",
+   "/home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:15:58 2025",
+ "timestampMillis": "1754655358488",
+ "status": {
+  "cmdId": "772a20d4-e67a-41d2-8f4d-ac73c7831112",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:16:01 2025",
+ "timestampMillis": "1754655361269",
+ "status": {
+  "cmdId": "772a20d4-e67a-41d2-8f4d-ac73c7831112",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Aug  8 14:16:01 2025",
+ "timestampMillis": "1754655361368",
+ "buildStep": {
+  "cmdId": "7a2fc507-cbc8-4678-a882-2eee5e92a320",
+  "name": "xclbinutilinfo",
+  "logFile": "",
+  "commandLine": "xclbinutil --quiet --force --info /home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin.info --input /home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin",
+  "args": [
+   "--quiet",
+   "--force",
+   "--info",
+   "/home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin.info",
+   "--input",
+   "/home/miahafiz/SpikerStream/krnl_spikerstream_hw.xclbin"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/miahafiz/SpikerStream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:16:01 2025",
+ "timestampMillis": "1754655361368",
+ "status": {
+  "cmdId": "7a2fc507-cbc8-4678-a882-2eee5e92a320",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:16:03 2025",
+ "timestampMillis": "1754655363555",
+ "status": {
+  "cmdId": "7a2fc507-cbc8-4678-a882-2eee5e92a320",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:16:03 2025",
+ "timestampMillis": "1754655363911",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/system_estimate_krnl_spikerstream_hw.xtxt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SYSTEM_ESTIMATE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:16:04 2025",
+ "timestampMillis": "1754655364111",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/logs/optraceViewer.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "OPERATION_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Aug  8 14:16:04 2025",
+ "timestampMillis": "1754655364120",
+ "status": {
+  "cmdId": "1eff5ebe-fd25-47c0-a288-8ef278dc4dfa",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:16:04 2025",
+ "timestampMillis": "1754655364319",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/reports/link/v++_link_krnl_spikerstream_hw_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Aug  8 14:16:04 2025",
+ "timestampMillis": "1754655364320",
+ "report": {
+  "path": "/home/miahafiz/SpikerStream/_x/v++_link_krnl_spikerstream_hw_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
